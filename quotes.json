@@ -1,0 +1,75 @@
+
+[
+  {
+    "id": 1,
+    "text": "The secret of getting ahead is getting started.",
+    "author": "Mark Twain",
+    "category": "Motivation"
+  },
+  {
+    "id": 2,
+    "text": "Great things are done by a series of small things brought together.",
+    "author": "Vincent van Gogh",
+    "category": "Success"
+  },
+  {
+    "id": 3,
+    "text": "Live as if you were to die tomorrow. Learn as if you were to live forever.",
+    "author": "Mahatma Gandhi",
+    "category": "Learning"
+  },
+  {
+    "id": 4,
+    "text": "Happiness depends upon ourselves.",
+    "author": "Aristotle",
+    "category": "Happiness"
+  },
+  {
+    "id": 5,
+    "text": "Courage is grace under pressure.",
+    "author": "Ernest Hemingway",
+    "category": "Courage"
+  },
+  {
+    "id": 6,
+    "text": "It always seems impossible until it is done.",
+    "author": "Nelson Mandela",
+    "category": "Motivation"
+  },
+  {
+    "id": 7,
+    "text": "Success is the sum of small efforts, repeated day in and day out.",
+    "author": "Robert Collier",
+    "category": "Success"
+  },
+  {
+    "id": 8,
+    "text": "The beautiful thing about learning is that nobody can take it away from you.",
+    "author": "B. B. King",
+    "category": "Learning"
+  },
+  {
+    "id": 9,
+    "text": "The purpose of our lives is to be happy.",
+    "author": "Dalai Lama",
+    "category": "Happiness"
+  },
+  {
+    "id": 10,
+    "text": "You must do the thing you think you cannot do.",
+    "author": "Eleanor Roosevelt",
+    "category": "Courage"
+  },
+  {
+    "id": 11,
+    "text": "Act as if what you do makes a difference. It does.",
+    "author": "William James",
+    "category": "Motivation"
+  },
+  {
+    "id": 12,
+    "text": "Success usually comes to those who are too busy to be looking for it.",
+    "author": "Henry David Thoreau",
+    "category": "Success"
+  }
+]

@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Quote Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="page">
+
+    <header class="topbar">
+        <div class="brand">✦ Daily Inspiration</div>
+        <span class="date" id="today"></span>
+    </header>
+
+    <section class="hero">
+        <p class="eyebrow">A LITTLE INSPIRATION, EVERY DAY</p>
+        <h1>Words to <span>move you</span>.</h1>
+        <p class="intro">
+            Find a thought worth carrying into your day.
+        </p>
+    </section>
+
+    <section class="quote-card" aria-live="polite">
+        <div class="quote-symbol">“</div>
+
+        <blockquote id="quoteText">
+            Your daily inspiration is loading...
+        </blockquote>
+
+        <p class="author" id="quoteAuthor">Please wait</p>
+
+        <div class="quote-meta">
+            <span class="tag" id="quoteCategory">INSPIRATION</span>
+            <span class="quote-count" id="quoteCount">Quote 1</span>
+        </div>
+    </section>
+
+    <section class="controls">
+
+        <label for="categorySelect">Explore a category</label>
+
+        <select id="categorySelect">
+            <option value="All">All categories</option>
+            <option value="Motivation">Motivation</option>
+            <option value="Success">Success</option>
+            <option value="Learning">Learning</option>
+            <option value="Happiness">Happiness</option>
+            <option value="Courage">Courage</option>
+        </select>
+
+        <div class="button-row">
+
+            <button class="primary-btn" id="newQuoteBtn">
+                New Quote
+            </button>
+
+            <button class="secondary-btn" id="themeBtn">
+                Change Theme
+            </button>
+
+            <button class="secondary-btn" id="autoBtn">
+                Start Auto Play
+            </button>
+
+        </div>
+
+        <p class="status" id="statusMessage">
+            Discover a new thought.
+        </p>
+
+    </section>
+
+    <section class="audio-panel">
+        <div>
+            <strong>Background Sound</strong>
+            <p>Enjoy your favourite background music.</p>
+        </div>
+
+        <audio controls loop>
+            <source src="media/background.mp3" type="audio/mpeg">
+        </audio>
+    </section>
+
+    <footer>
+        <span>Made with HTML, CSS and JavaScript</span>
+        <span>Stay Inspired!</span>
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
